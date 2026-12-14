@@ -1,0 +1,151 @@
+{
+ "source": "NewSCD_TS.xlsx",
+ "unit": "calendar days",
+ "rule": "Finish = Start + Duration; next Start = previous Finish + 1; PW-LEVEL 01 runs with PW-ATTIC LEVEL",
+ "levels": [
+  {
+   "seq": 1,
+   "level": "PW-BASEMENT 02",
+   "duration": 60,
+   "start": "2027-01-01",
+   "finish": "2027-03-02",
+   "inModel": true,
+   "elevation": -2.2999999999999927
+  },
+  {
+   "seq": 2,
+   "level": "PW-BASEMENT 01",
+   "duration": 90,
+   "start": "2027-03-03",
+   "finish": "2027-06-01",
+   "inModel": true,
+   "elevation": 1.5000000000000013
+  },
+  {
+   "seq": 3,
+   "level": "PW-LOWER GROUND LEVEL",
+   "duration": 60,
+   "start": "2027-06-02",
+   "finish": "2027-08-01",
+   "inModel": true,
+   "elevation": 5.3
+  },
+  {
+   "seq": 4,
+   "level": "PW-UPPER GROUND LEVEL",
+   "duration": 30,
+   "start": "2027-08-02",
+   "finish": "2027-09-01",
+   "inModel": true,
+   "elevation": 9.999999999999996
+  },
+  {
+   "seq": 5,
+   "level": "PW-ATTIC LEVEL",
+   "duration": 30,
+   "start": "2027-09-02",
+   "finish": "2027-10-02",
+   "inModel": true,
+   "elevation": 17.325000000000003
+  },
+  {
+   "seq": 6,
+   "level": "PW-LEVEL 01",
+   "duration": 30,
+   "start": "2027-09-02",
+   "finish": "2027-10-02",
+   "inModel": true,
+   "elevation": 19.425
+  },
+  {
+   "seq": 7,
+   "level": "HRES-LEVEL 02",
+   "duration": 30,
+   "start": "2027-10-03",
+   "finish": "2027-11-02",
+   "inModel": true,
+   "elevation": 22.925
+  },
+  {
+   "seq": 8,
+   "level": "HRES-LEVEL 03",
+   "duration": 30,
+   "start": "2027-11-03",
+   "finish": "2027-12-03",
+   "inModel": true,
+   "elevation": 26.424999999999997
+  },
+  {
+   "seq": 9,
+   "level": "HRES-LEVEL 04",
+   "duration": 30,
+   "start": "2027-12-04",
+   "finish": "2028-01-03",
+   "inModel": true,
+   "elevation": 29.925
+  },
+  {
+   "seq": 10,
+   "level": "HRES-LEVEL 05",
+   "duration": 30,
+   "start": "2028-01-04",
+   "finish": "2028-02-03",
+   "inModel": true,
+   "elevation": 33.425000000000004
+  },
+  {
+   "seq": 11,
+   "level": "HRES-LEVEL 06",
+   "duration": 30,
+   "start": "2028-02-04",
+   "finish": "2028-03-05",
+   "inModel": true,
+   "elevation": 36.925
+  },
+  {
+   "seq": 12,
+   "level": "HRES-LEVEL 07",
+   "duration": 30,
+   "start": "2028-03-06",
+   "finish": "2028-04-05",
+   "inModel": true,
+   "elevation": 40.425
+  },
+  {
+   "seq": 13,
+   "level": "HRES-LEVEL 08",
+   "duration": 30,
+   "start": "2028-04-06",
+   "finish": "2028-05-06",
+   "inModel": true,
+   "elevation": 43.925000000000004
+  },
+  {
+   "seq": 14,
+   "level": "HRES-LEVEL 09",
+   "duration": 30,
+   "start": "2028-05-07",
+   "finish": "2028-06-06",
+   "inModel": true,
+   "elevation": 47.875
+  },
+  {
+   "seq": 15,
+   "level": "PW-ROOF FLOOR LEVEL",
+   "duration": 30,
+   "start": "2028-06-07",
+   "finish": "2028-07-07",
+   "inModel": true,
+   "elevation": 52.774999999999864
+  },
+  {
+   "seq": 16,
+   "level": "PW-TOP ROOF LEVEL",
+   "duration": 30,
+   "start": "2028-07-08",
+   "finish": "2028-08-07",
+   "inModel": true,
+   "elevation": 56.44499999999985
+  }
+ ]
+}
